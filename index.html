@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>UN SDG Interactive Reviewer | AP 9</title>
+
+  <style>
+    :root {
+      --navy: #123047;
+      --blue: #24779f;
+      --green: #2c785f;
+      --gold: #f3bf51;
+      --white: #ffffff;
+      --light: #eef8fb;
+      --text: #24323c;
+      --muted: #60707b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, #edf8fc 0%, #ffffff 58%, #f1faf5 100%);
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 45px 20px;
+      overflow: hidden;
+      position: relative;
+      text-align: center;
+      color: var(--white);
+      background: linear-gradient(135deg, #102d43, #23779f);
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,.22);
+    }
+
+    .hero::before {
+      width: 460px;
+      height: 460px;
+      top: -230px;
+      right: -150px;
+      background: rgba(255,255,255,.05);
+    }
+
+    .hero::after {
+      width: 310px;
+      height: 310px;
+      bottom: -155px;
+      left: -100px;
+      background: rgba(255,255,255,.04);
+    }
+
+    .content {
+      width: min(900px, 92%);
+      position: relative;
+      z-index: 1;
+    }
+
+    .subject {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 8px 15px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.34);
+      background: rgba(255,255,255,.10);
+      font-size: .85rem;
+      font-weight: 800;
+      letter-spacing: .8px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.7rem, 7vw, 5.8rem);
+      line-height: .98;
+      letter-spacing: -2px;
+    }
+
+    h1 span {
+      color: var(--gold);
+    }
+
+    .topic {
+      margin: 23px auto 0;
+      max-width: 720px;
+      color: #e8f5f9;
+      font-size: clamp(1rem, 2vw, 1.18rem);
+      line-height: 1.7;
+    }
+
+    .definition {
+      max-width: 700px;
+      margin: 25px auto 0;
+      padding: 18px 22px;
+      border-radius: 17px;
+      background: rgba(255,255,255,.10);
+      border: 1px solid rgba(255,255,255,.18);
+      color: #effaff;
+      font-size: .96rem;
+      line-height: 1.65;
+    }
+
+    .definition strong {
+      color: #ffe29a;
+    }
+
+    .quote {
+      max-width: 720px;
+      margin: 26px auto 0;
+      color: #ffffff;
+      font-size: clamp(1.05rem, 2vw, 1.25rem);
+      font-style: italic;
+      font-weight: 700;
+      line-height: 1.6;
+    }
+
+    .quote span {
+      display: block;
+      margin-top: 8px;
+      color: #d8eff7;
+      font-size: .8rem;
+      font-style: normal;
+      font-weight: 700;
+      letter-spacing: .4px;
+    }
+
+    .start-button {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 15px 24px;
+      border-radius: 12px;
+      color: #513900;
+      background: var(--gold);
+      text-decoration: none;
+      font-weight: 900;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .start-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 11px 22px rgba(0,0,0,.22);
+    }
+
+    footer {
+      padding: 22px 20px;
+      text-align: center;
+      background: var(--navy);
+      color: #dceef5;
+      font-size: .88rem;
+    }
+
+    footer strong {
+      color: var(--white);
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="hero">
+    <div class="content">
+
+      <div class="subject">
+        ARALING PANLIPUNAN 9
+      </div>
+
+      <h1>
+        UN SDG<br>
+        <span>Interactive Reviewer</span>
+      </h1>
+
+    
+
+      <div class="definition">
+        <strong>Sustainable Development Goals (SDGs)</strong> ay 17 magkakaugnay na layunin
+        na gumagabay sa mga bansa sa pagtugon sa kahirapan, gutom, hindi pagkakapantay-pantay,
+        pagkasira ng kalikasan, at iba pang hamon ng daigdig.
+      </div>
+
+      <div class="quote">
+        “Ang tunay na pag-unlad ay hindi nang-iiwan ng tao,
+        hindi sumisira ng kalikasan, at hindi ipinagpapalit ang kinabukasan.”
+      
+      </div>
+
+      <!-- ILAGAY ANG LUMI LINK SA LOOB NG HREF -->
+      <a href="UN SDG.html" class="start-button">
+        Simulan ang Interactive Reviewer →
+      </a>
+
+    </div>
+  </section>
+
+  <footer>
+    <strong>UN SDG Interactive Reviewer</strong><br>
+    Araling Panlipunan 9 • Likas-Kayang Pag-unlad
+  </footer>
+
+</body>
+</html>
